@@ -1,24 +1,20 @@
-# 🌐 IoT Sensor Dashboard
+# 🚀 Sensor-Core: IoT Big Data Management Suite
 
-A real-time dashboard for monitoring and visualizing IoT sensor data.
-
-## 🚀 Features
-* **Real-time Updates:** Live data streaming from sensors.
-* **Data Visualization:** Interactive charts and gauges.
-* **Alerts:** Notifications when thresholds are exceeded.
+A high-performance Desktop Application built with **Electron**, **Express**, and **MongoDB Atlas** for managing and visualizing time-series IoT sensor data.
 
 ## 🛠️ Tech Stack
-* **Frontend:** (e.g., React, Vue, or Plain HTML/CSS)
-* **Backend:** (e.g., Node.js, Python, or Firebase)
-* **Protocol:** (e.g., MQTT, HTTP, or WebSockets)
+- **Database:** MongoDB Atlas (NoSQL Document Store)
+- **Backend:** Node.js / Express (REST API)
+- **Frontend:** Electron.js (Desktop Environment)
+- **Analytics:** Chart.js (Big Data Visualization)
 
-## 📦 Installation
-1. Clone the repo:
-   `git clone https://github.com/Salmimeta/IoT_Sensor_Dashboard.git`
-2. Install dependencies:
-   `npm install` (or your specific command)
-3. Start the project:
-   `npm start`
+## 🌟 Features
+- **Admin Interface:** Register new sensor hardware directly into the cloud database.
+- **Client Dashboard:** Real-time multi-line time-series analysis of sensor telemetry.
+- **Big Data Architecture:** Leverages MongoDB's flexible schema for historical data "bucketing".
 
----
-*Created by Salma*
+## 🚦 Getting Started
+1. Run `npm install` in both `/server` and `/desktop-app`.
+2. Configure your `.env` with your MongoDB URI.
+3. Start the server: `node server/server.js`.
+4. Launch the app: `npm start` (inside desktop-app).
